@@ -1,0 +1,67 @@
+.ht-body {
+  width: 200px;
+  background: #f1c40f;
+  border: 4px solid #333;
+  border-radius: 10px;
+  padding: 10px;
+  margin: auto;
+  text-align: center;
+  box-shadow: 0 0 10px #000;
+}
+
+.ht-screen {
+  background: #1e272e;
+  color: #0f0;
+  padding: 10px;
+  border-radius: 6px;
+  height: 60px;
+  position: relative;
+}
+
+#vu-container {
+  width: 100%;
+  height: 8px;
+  background: #333;
+  margin-bottom: 5px;
+  border-radius: 4px;
+}
+
+#vu-meter {
+  height: 100%;
+  width: 0%;
+  background: #76ff03;
+  transition: width 0.1s;
+  border-radius: 4px;
+}
+
+.ht-buttons {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.ht-buttons button {
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+}
+
+.ht-buttons button {
+  background: #444; /* default inactive gray */
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  transition: background 0.2s;
+}
+
+/* Active style */
+.ht-buttons button.active {
+  background: #4caf50; /* green */
+}

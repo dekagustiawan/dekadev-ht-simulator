@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>HT Simulator (WebRTC)</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="ht-body">
+        <div class="ht-screen">
+            <div id="vu-container">
+                <div id="vu-meter"></div>
+            </div>
+            <p id="status">Disconnected</p>
+        </div>
+
+        <div class="ht-buttons">
+            <button id="btn-power">🔌</button>
+            <button id="btn-channel">🔁</button>
+            <button id="ptt">🎤</button>
+        </div>
+    </div>
+    <button id="btn-request-mic">🎙️ Allow Microphone</button>
+
+    <script src="script.js"></script>
+    <script>
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+            alert("⚠️ Your browser does not support microphone access. Try using Chrome.");
+        }
+    </script>
+</body>
+
+</html>

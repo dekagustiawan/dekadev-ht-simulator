@@ -1,0 +1,8 @@
+version: '3'
+services:
+  handy-talky:
+    build: .
+    ports:
+      - "8080:8080"  # WebSocket server
+      - "8081:8081"  # HTTP client
+    restart: unless-stopped
